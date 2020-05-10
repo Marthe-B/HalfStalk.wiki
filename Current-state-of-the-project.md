@@ -5,11 +5,11 @@ HALF STALK is a zombie survival game, the goal is to progress through the level 
 
 ### 1
 ![](https://i.imgur.com/tbl5AEu.png)
-Zombies will spawn near you and chase you at a frightening pace, so you have to outmaneuver them. The only way to kill them is to shoot them. You can aim with the mouse and shoot with left-mouse click.
+Zombies will spawn near you and chase you at a frightening pace, so you have to outmaneuver them. The only way to kill them is to shoot them. You must aim with the mouse and shoot with left-mouse click.
 
 ![](https://i.imgur.com/Ve82IKF.png)
 
-They will lose HP each time you shoot them, so make sure you hit them a couple of times to kill them. You must aim with the mouse and shoot with left-mouse click. 
+They will lose HP each time you shoot them, so make sure you hit them a couple of times to kill them.
 
 ![](https://i.imgur.com/jDfr1Ic.png)
 

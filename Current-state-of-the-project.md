@@ -1,6 +1,6 @@
 # Current state of the project
 
-
+![](https://imgur.com/2BG0liB)
 HALF STALK is a zombie survival game, the goal is to progress through the level with fending off zombies without getting killed. You will spawn as the main character on a plot of land for you to discover and you move around using the arrow keys or W, A, S, D.
 
 ### 1

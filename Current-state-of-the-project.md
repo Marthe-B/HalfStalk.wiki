@@ -18,7 +18,7 @@ If the zombies touches the main character you will lose HP and if they manage to
 
 ### 2
 ![](https://i.imgur.com/DdKwrQf.png)
-Halfway through the level you will see a "entrance" to the next level, but to get through this you will need a code.
+Halfway through the level you will see a "entrance" to the next level, but to get through this you will need a code. Progression to the next level is not yet implemented.
 
 ### 3
 ![](https://i.imgur.com/7pTy8Ss.png)
@@ -26,5 +26,4 @@ If you manage to progress through the level without getting killed, you will get
 
 ![](https://i.imgur.com/yWaXQyf.png)
 
-
-
+This is as far as the game has been developed and once you have reached this stage the level there 

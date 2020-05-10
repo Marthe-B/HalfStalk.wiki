@@ -26,4 +26,4 @@ If you manage to progress through the level without getting killed, you will get
 
 ![](https://i.imgur.com/yWaXQyf.png)
 
-This is as far as the game has been developed so far. For more information on futire development plans, see Direction of game development[https://github.com/Marthe-B/HalfStalk/wiki/Direction-of-game-development](here)
+This is as far as the game has been developed so far. For more information on futire development plans, see Direction of game development [here](https://github.com/Marthe-B/HalfStalk/wiki/Direction-of-game-development)

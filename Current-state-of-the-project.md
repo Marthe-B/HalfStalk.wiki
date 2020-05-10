@@ -17,7 +17,7 @@ If the zombies touches the main character you will lose HP and if they manage to
 
 
 ### 2
-![](https://i.imgur.com/jDfr1Ic.png)
+![](https://i.imgur.com/DdKwrQf.png)
 Halfway through the level you will see a "entrance" to the next level, but to get through this you will need a code.
 
 ### 3

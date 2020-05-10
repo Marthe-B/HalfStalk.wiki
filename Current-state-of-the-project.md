@@ -7,9 +7,12 @@ HALF STALK is a zombie survival game, the goal is to progress through the level 
 ![](https://i.imgur.com/tbl5AEu.png)
 Zombies will spawn near you and chase you at a frightening pace, so you have to outmaneuver them. The only way to kill them is to shoot them. You can aim with the mouse and shoot with left-mouse click.
 
+![](https://i.imgur.com/Ve82IKF.png)
 They lose HP each time you shoot them, so make sure you hit them a couple of times to kill them. You must aim with the mouse and shoot with left-mouse click. 
 
+![](https://i.imgur.com/jDfr1Ic.png)
 If the zombies touches the main character you will lose HP and if they manage to kill you, the game will restart and you will respawn at the same place where you started at first. 
+
 
 ### 2
 Halfway through the level you will see a "entrance" to the next level, but to get through this you will need a code.

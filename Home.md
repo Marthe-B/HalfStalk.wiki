@@ -7,7 +7,7 @@ This project is created for learning purposes. Both for us and anyone who wants 
 Have fun!
 
 ### License
-This project is licensed under the MIT lisence.
+This project is licensed under the MIT license.
 
  
 ### Overview

@@ -24,6 +24,7 @@ Halfway through the level you will see a "entrance" to the next level, but to ge
 ![](https://i.imgur.com/7pTy8Ss.png)
 If you manage to progress through the level without getting killed, you will get to the end of the level where you see a dead scientist laying on the ground. Kill the remaining zombies before you go near his body to reveal a message he has left for you.
 
+
 ![](https://i.imgur.com/yWaXQyf.png)
 
-This is as far as the game has been developed so far. For more information on futire development plans, see Direction of game development [here](https://github.com/Marthe-B/HalfStalk/wiki/Direction-of-game-development)
+This is as far as the game has been developed so far. For more information on future development plans, see Direction of game development [here](https://github.com/Marthe-B/HalfStalk/wiki/Direction-of-game-development)
